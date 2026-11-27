@@ -1,0 +1,8 @@
+# Sadece model ve dokümantasyon paylaşılıyor; geri kalan her şey hariç
+*
+!.gitignore
+!README.md
+!models/
+models/*
+!models/lgbm_v2_*.txt
+!models/lgbm_v2_report.json
